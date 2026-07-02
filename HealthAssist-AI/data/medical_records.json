@@ -1,0 +1,29 @@
+[
+  {
+    "record_id": "HR-1718900001",
+    "patient_id": "P-1001",
+    "date_recorded": "2026-05-15",
+    "diagnosis": "Seasonal Allergies",
+    "symptoms": "Sneezing, itchy eyes, runny nose",
+    "doctor_id": "D-05",
+    "notes": "Prescribed antihistamines. Follow up if symptoms worsen."
+  },
+  {
+    "record_id": "HR-1718900002",
+    "patient_id": "P-1001",
+    "date_recorded": "2026-02-10",
+    "diagnosis": "Mild Asthma Exacerbation",
+    "symptoms": "Shortness of breath after exercise, wheezing",
+    "doctor_id": "D-02",
+    "notes": "Inhaler refilled. Advised to avoid cold air during exercise."
+  },
+  {
+    "record_id": "HR-1718900003",
+    "patient_id": "P-1002",
+    "date_recorded": "2026-06-01",
+    "diagnosis": "Uncontrolled Hypertension",
+    "symptoms": "Frequent morning headaches, dizziness",
+    "doctor_id": "D-01",
+    "notes": "Adjusted medication dosage. Ordered ECG and lab work."
+  }
+]

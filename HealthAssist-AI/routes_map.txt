@@ -1,0 +1,16 @@
+25: def run_orchestrator(query):
+333: def ent_agent_card(name, icon, delay, tokens):
+385: def kpi(title, val, color="#F8FAFC"):
+513: elif choice.startswith("💬 2"):
+783: elif choice.startswith("🧠 3"):
+905: elif choice.startswith("👨‍⚕️ 4"):
+998: elif choice.startswith("📅 5"):
+1101: elif choice.startswith("📄 6"):
+1182: elif choice.startswith("🛠️ 7"):
+1265: elif choice.startswith("🏗️ 8"):
+1314: elif choice.startswith("📚 9"):
+1341: elif choice.startswith("🏆 10"):
+1415: elif choice.startswith("🧑‍⚕️ 11"):
+1455: elif choice.startswith("📁 12"):
+1660: elif choice.startswith("📁 13"):
+1703: def history_metric(title, value, color="#00F0FF"):

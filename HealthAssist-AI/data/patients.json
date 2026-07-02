@@ -1,0 +1,44 @@
+[
+  {
+    "patient_id": "P-1001",
+    "name": "Demo User",
+    "age": 34,
+    "gender": "Female",
+    "blood_type": "O+",
+    "risk_score": 12,
+    "chronic_conditions": ["Mild Asthma"],
+    "recent_vitals": {
+      "heart_rate": 78,
+      "blood_pressure": "118/75",
+      "temperature": 98.6
+    }
+  },
+  {
+    "patient_id": "P-1002",
+    "name": "John Doe",
+    "age": 55,
+    "gender": "Male",
+    "blood_type": "A-",
+    "risk_score": 45,
+    "chronic_conditions": ["Type 2 Diabetes", "Hypertension"],
+    "recent_vitals": {
+      "heart_rate": 88,
+      "blood_pressure": "145/90",
+      "temperature": 98.4
+    }
+  },
+  {
+    "patient_id": "P-1003",
+    "name": "Sarah Connor",
+    "age": 28,
+    "gender": "Female",
+    "blood_type": "B+",
+    "risk_score": 5,
+    "chronic_conditions": [],
+    "recent_vitals": {
+      "heart_rate": 65,
+      "blood_pressure": "110/70",
+      "temperature": 98.2
+    }
+  }
+]
